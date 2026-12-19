@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Hammurabi/Hammurabi.vcxproj" Id="0f7929e6-4ff9-4742-b7a9-ad23d4b0ac1c" />
+</Solution>
